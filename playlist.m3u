@@ -1,5 +1,0 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="channel1" tvg-name="News Channel" tvg-logo="https://example.com" group-title="News",News Channel HD
-https://example.com
-#EXTINF:-1 tvg-id="channel2" tvg-name="Sports Channel" tvg-logo="https://example.com" group-title="Sports",Sports Channel
-https://example.com
